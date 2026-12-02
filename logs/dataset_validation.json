@@ -1,0 +1,311 @@
+{
+  "timestamp": 1775911745,
+  "target_images_per_class": 1200,
+  "summary": {
+    "total_rgb": 31200,
+    "total_features": 31200,
+    "total_paired": 31200,
+    "invalid_feature_dim": 0,
+    "min_paired_count": 1200,
+    "max_paired_count": 1200,
+    "imbalance_ratio": 1.0,
+    "balance_state": "ok"
+  },
+  "per_class": [
+    {
+      "class": "A",
+      "rgb_count": 1200,
+      "feature_count": 1200,
+      "paired_count": 1200,
+      "target": 1200,
+      "coverage_pct": 100.0,
+      "missing_rgb_count": 0,
+      "missing_feature_count": 0
+    },
+    {
+      "class": "B",
+      "rgb_count": 1200,
+      "feature_count": 1200,
+      "paired_count": 1200,
+      "target": 1200,
+      "coverage_pct": 100.0,
+      "missing_rgb_count": 0,
+      "missing_feature_count": 0
+    },
+    {
+      "class": "C",
+      "rgb_count": 1200,
+      "feature_count": 1200,
+      "paired_count": 1200,
+      "target": 1200,
+      "coverage_pct": 100.0,
+      "missing_rgb_count": 0,
+      "missing_feature_count": 0
+    },
+    {
+      "class": "D",
+      "rgb_count": 1200,
+      "feature_count": 1200,
+      "paired_count": 1200,
+      "target": 1200,
+      "coverage_pct": 100.0,
+      "missing_rgb_count": 0,
+      "missing_feature_count": 0
+    },
+    {
+      "class": "E",
+      "rgb_count": 1200,
+      "feature_count": 1200,
+      "paired_count": 1200,
+      "target": 1200,
+      "coverage_pct": 100.0,
+      "missing_rgb_count": 0,
+      "missing_feature_count": 0
+    },
+    {
+      "class": "F",
+      "rgb_count": 1200,
+      "feature_count": 1200,
+      "paired_count": 1200,
+      "target": 1200,
+      "coverage_pct": 100.0,
+      "missing_rgb_count": 0,
+      "missing_feature_count": 0
+    },
+    {
+      "class": "G",
+      "rgb_count": 1200,
+      "feature_count": 1200,
+      "paired_count": 1200,
+      "target": 1200,
+      "coverage_pct": 100.0,
+      "missing_rgb_count": 0,
+      "missing_feature_count": 0
+    },
+    {
+      "class": "H",
+      "rgb_count": 1200,
+      "feature_count": 1200,
+      "paired_count": 1200,
+      "target": 1200,
+      "coverage_pct": 100.0,
+      "missing_rgb_count": 0,
+      "missing_feature_count": 0
+    },
+    {
+      "class": "I",
+      "rgb_count": 1200,
+      "feature_count": 1200,
+      "paired_count": 1200,
+      "target": 1200,
+      "coverage_pct": 100.0,
+      "missing_rgb_count": 0,
+      "missing_feature_count": 0
+    },
+    {
+      "class": "J",
+      "rgb_count": 1200,
+      "feature_count": 1200,
+      "paired_count": 1200,
+      "target": 1200,
+      "coverage_pct": 100.0,
+      "missing_rgb_count": 0,
+      "missing_feature_count": 0
+    },
+    {
+      "class": "K",
+      "rgb_count": 1200,
+      "feature_count": 1200,
+      "paired_count": 1200,
+      "target": 1200,
+      "coverage_pct": 100.0,
+      "missing_rgb_count": 0,
+      "missing_feature_count": 0
+    },
+    {
+      "class": "L",
+      "rgb_count": 1200,
+      "feature_count": 1200,
+      "paired_count": 1200,
+      "target": 1200,
+      "coverage_pct": 100.0,
+      "missing_rgb_count": 0,
+      "missing_feature_count": 0
+    },
+    {
+      "class": "M",
+      "rgb_count": 1200,
+      "feature_count": 1200,
+      "paired_count": 1200,
+      "target": 1200,
+      "coverage_pct": 100.0,
+      "missing_rgb_count": 0,
+      "missing_feature_count": 0
+    },
+    {
+      "class": "N",
+      "rgb_count": 1200,
+      "feature_count": 1200,
+      "paired_count": 1200,
+      "target": 1200,
+      "coverage_pct": 100.0,
+      "missing_rgb_count": 0,
+      "missing_feature_count": 0
+    },
+    {
+      "class": "O",
+      "rgb_count": 1200,
+      "feature_count": 1200,
+      "paired_count": 1200,
+      "target": 1200,
+      "coverage_pct": 100.0,
+      "missing_rgb_count": 0,
+      "missing_feature_count": 0
+    },
+    {
+      "class": "P",
+      "rgb_count": 1200,
+      "feature_count": 1200,
+      "paired_count": 1200,
+      "target": 1200,
+      "coverage_pct": 100.0,
+      "missing_rgb_count": 0,
+      "missing_feature_count": 0
+    },
+    {
+      "class": "Q",
+      "rgb_count": 1200,
+      "feature_count": 1200,
+      "paired_count": 1200,
+      "target": 1200,
+      "coverage_pct": 100.0,
+      "missing_rgb_count": 0,
+      "missing_feature_count": 0
+    },
+    {
+      "class": "R",
+      "rgb_count": 1200,
+      "feature_count": 1200,
+      "paired_count": 1200,
+      "target": 1200,
+      "coverage_pct": 100.0,
+      "missing_rgb_count": 0,
+      "missing_feature_count": 0
+    },
+    {
+      "class": "S",
+      "rgb_count": 1200,
+      "feature_count": 1200,
+      "paired_count": 1200,
+      "target": 1200,
+      "coverage_pct": 100.0,
+      "missing_rgb_count": 0,
+      "missing_feature_count": 0
+    },
+    {
+      "class": "T",
+      "rgb_count": 1200,
+      "feature_count": 1200,
+      "paired_count": 1200,
+      "target": 1200,
+      "coverage_pct": 100.0,
+      "missing_rgb_count": 0,
+      "missing_feature_count": 0
+    },
+    {
+      "class": "U",
+      "rgb_count": 1200,
+      "feature_count": 1200,
+      "paired_count": 1200,
+      "target": 1200,
+      "coverage_pct": 100.0,
+      "missing_rgb_count": 0,
+      "missing_feature_count": 0
+    },
+    {
+      "class": "V",
+      "rgb_count": 1200,
+      "feature_count": 1200,
+      "paired_count": 1200,
+      "target": 1200,
+      "coverage_pct": 100.0,
+      "missing_rgb_count": 0,
+      "missing_feature_count": 0
+    },
+    {
+      "class": "W",
+      "rgb_count": 1200,
+      "feature_count": 1200,
+      "paired_count": 1200,
+      "target": 1200,
+      "coverage_pct": 100.0,
+      "missing_rgb_count": 0,
+      "missing_feature_count": 0
+    },
+    {
+      "class": "X",
+      "rgb_count": 1200,
+      "feature_count": 1200,
+      "paired_count": 1200,
+      "target": 1200,
+      "coverage_pct": 100.0,
+      "missing_rgb_count": 0,
+      "missing_feature_count": 0
+    },
+    {
+      "class": "Y",
+      "rgb_count": 1200,
+      "feature_count": 1200,
+      "paired_count": 1200,
+      "target": 1200,
+      "coverage_pct": 100.0,
+      "missing_rgb_count": 0,
+      "missing_feature_count": 0
+    },
+    {
+      "class": "Z",
+      "rgb_count": 1200,
+      "feature_count": 1200,
+      "paired_count": 1200,
+      "target": 1200,
+      "coverage_pct": 100.0,
+      "missing_rgb_count": 0,
+      "missing_feature_count": 0
+    }
+  ],
+  "finger_state_distribution": {
+    "thumb": {
+      "0": 0,
+      "1": 0,
+      "2": 31200
+    },
+    "index": {
+      "0": 12204,
+      "1": 6188,
+      "2": 12808
+    },
+    "middle": {
+      "0": 18638,
+      "1": 2962,
+      "2": 9600
+    },
+    "ring": {
+      "0": 25684,
+      "1": 1916,
+      "2": 3600
+    },
+    "pinky": {
+      "0": 22193,
+      "1": 2399,
+      "2": 6608
+    }
+  },
+  "palm_direction_distribution": {
+    "camera": 25778,
+    "face": 0,
+    "up": 0,
+    "down": 1828,
+    "left": 3594,
+    "right": 0
+  }
+}
